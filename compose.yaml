@@ -1,0 +1,7 @@
+﻿services:
+  parallelism:
+    image: parallelism
+    build:
+      context: .
+      dockerfile: Parallelism/Dockerfile
+
